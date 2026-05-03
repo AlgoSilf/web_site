@@ -1,0 +1,24 @@
+h3 {
+    color: rgb(255, 255, 255);
+}
+
+body {
+    background-color:#2c7ebd;
+}
+
+img {
+    border: 3px solid #ffffff;
+    width: 600px;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color:#ffffff ;
+}
+
+a {
+    color: #000000;
+}
